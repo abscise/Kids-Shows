@@ -1,6 +1,6 @@
 # ¡Despierta, Piloncito!: storyboard
 
-**Status:** Draft 1, waiting for the director's approval. No pictures or clips made.
+**Status:** Approved by the director on 2026-12-25, in 1080p, spending at most 500 Higgsfield credits.
 
 **Song:** Fiesta A, 82.4 seconds, 102 BPM. Cuts sit on the song's measured beats.
 

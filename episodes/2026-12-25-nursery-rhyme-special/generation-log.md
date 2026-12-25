@@ -1,0 +1,18 @@
+# Generation log
+
+Credit limit approved by the director: 500. Pictures cost 2 credits each.
+
+| Picture | Higgsfield job | Note |
+|---|---|---|
+| place | `58e7f6a9-f03c-491a-bf2c-fc9d4688bf0d` | Good |
+| shot 7 | `0c43b593-5178-400c-a4d0-c5ec6e0ac638` | Rendering |
+| shot 5 v1 | `0c300498-a194-479f-9fcb-c50e2063abbd` | Too far away, coat too pale |
+| shot 5 v2 | `f46fd397-9885-49a8-a6d0-ff7e12ac9d86` | Rendering |
+| shot 6 | `336809ea-5297-466a-9066-cd3851fa2560` | Rendering |
+| shot 9 | `52c57486-a923-466f-8525-8bb8aa04eb28` | Good |
+| shot 10 | `beaf5f84-90bd-4056-b192-11f6eb37b44d` | Good |
+| shot 11 | `b09f6ee5-1647-41f2-b69e-75a71275e048` | Rendering |
+| shot 13 v1 | `e73c2cd8-65bd-4617-816a-13089c971b8e` | Pets too small, Nopalito too tall |
+| shot 13 v2 | `16a2b432-1eb3-47a0-a714-9a7ee57b6743` | Rendering |
+| shot 14 v1 | `74b4137d-7fa5-4c27-a7ff-7a292479718f` | Sleeping dogs turned into cats |
+| shot 14 v2 | `8572a09f-c56b-4157-82a1-08beea23699b` | Rendering |
