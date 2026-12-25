@@ -14,8 +14,10 @@ Treat a bare idea ("a video about brushing teeth") as a request for an episode.
 
 Where they differ, use these:
 
-- Generate through the `higgsfield` CLI. Ignore the connector (MCP) setup steps
-  in `ai-kids-cartoon-videos`.
+- Generate through the `higgsfield` CLI when it is signed in (its login does not
+  carry over to new cloud sessions). Otherwise use the Higgsfield connector
+  (MCP) tools, if the session has them. Both use the same account and credits,
+  so never submit the same job through both.
 - The user wants 2 to 4 minute episodes. The song workflow supports only 60 or
   120 seconds, so aim for 120 and offer 60 when credits are short. Never promise
   a longer video without a tested way to make it.
@@ -31,7 +33,8 @@ Where they differ, use these:
 Work in stages. Stop for the user's approval wherever it says **OK**. Develop
 creative details yourself rather than asking the user for them.
 
-1. Check `higgsfield account status`. If signed out, the user has to sign in.
+1. Check `higgsfield account status`, or the connector's `balance` tool. If
+   neither works, the user has to sign in.
 2. Pitch 10 distinct concepts: title, main character, story, lesson, song title,
    one-line chorus, environment. Generate nothing yet. **OK**
    Skip the pitch if the user already gave an idea.
