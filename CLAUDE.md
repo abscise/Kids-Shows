@@ -19,6 +19,8 @@ Read these before any story or character work:
 - `CULTURAL_RESEARCH.md`: findings, sources, rules and the idea bank.
 - `SOCIAL_MEDIA_PUBLISHING_GUIDE.md`: titles, captions, hashtags and platform
   rules. Read it when a video is completed.
+- `PUBLISHING_LOG.md`: what was posted, where and when.
+- `PUBLISHING_WORKFLOW.md`: how the `/publish` command works.
 
 Add only approved or verified information, and write "Needs confirmation" for
 the rest. If a request mentions an earlier event that is not in the continuity
@@ -95,7 +97,7 @@ Deliver 1080x1920, 9:16. Stop for approval wherever it says **OK**.
 9. **Assembly:** captions in both languages, mix, final cut. **OK**
 10. **Packaging:** cover, audience setting and the publishing package from
     `SOCIAL_MEDIA_PUBLISHING_GUIDE.md`, prepared automatically. **OK**
-    The user publishes.
+    Then wait. See "Publishing".
 
 ### Final delivery
 
@@ -115,6 +117,15 @@ Then update `EPISODE_CONTINUITY.md`. Keep captions out of the top 220, bottom
 400 and right 160 pixels until checked on a phone. Talking characters, voice
 consistency and character consistency across clips are untested: treat the first
 short as a test and say so.
+
+## Publishing
+
+- Upload, schedule or post **only** after the user types `/publish now` (or a
+  platform version of it) **and** then approves the exact review it shows.
+- Finishing or approving a video, song or cover never authorizes publishing.
+- No background or automatic publishing, and no scheduled tasks that publish.
+- Change `PUBLISHING_LOG.md` only through the command's script. Never erase its
+  history. Never call a post successful until the platform confirms it.
 
 ## Cultural research
 

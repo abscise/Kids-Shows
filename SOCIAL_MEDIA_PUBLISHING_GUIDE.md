@@ -128,7 +128,7 @@ Prepare this for every completed video. Everything must match the actual song an
 - **AI label:** On
 ```
 
-The director approves the package. The director publishes the video.
+The director approves the package. Nothing is posted until the director runs `/publish now` and approves the review. See `PUBLISHING_WORKFLOW.md`.
 
 ## 8. Quality check
 
@@ -200,3 +200,4 @@ Update it when the director approves a meaningful change to our branding or publ
 |---|---|
 | 2026-12-25 | Guide created |
 | 2026-12-25 | Channel name added: Patitas Del Rancho |
+| 2026-12-25 | Publishing now goes through the `/publish` command |
