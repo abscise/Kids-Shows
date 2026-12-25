@@ -1,6 +1,6 @@
 # Nursery-rhyme special: brief
 
-**Status:** Stage 2. The director chose *¡Despierta, Piloncito!* on 2026-12-25. Lyrics draft 1 in `lyrics.md`, waiting for approval. Nothing generated.
+**Status:** Stage 3. Lyrics approved. Four Suno versions made on 2026-12-25 and waiting for the director to listen and choose. No animation work before that.
 
 One-time format. The studio's normal format, workflow, cast and style do not change.
 

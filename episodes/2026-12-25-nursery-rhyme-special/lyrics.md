@@ -1,6 +1,6 @@
 # ¡Despierta, Piloncito!
 
-**Status:** Draft 1, waiting for the director's approval. No music generated.
+**Status:** Approved by the director on 2026-12-25.
 
 ## Suno lyrics
 
