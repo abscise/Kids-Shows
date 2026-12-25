@@ -1,0 +1,48 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,StrikeOut,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: S,FeriaCap,94,&H0032D7FF,&H00FFFFFF,&H00381428,&H80000000,0,0,0,0,100,100,0,0,1,9,3,2,165,165,415,1
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:03.07,0:00:05.55,S,,0,0,0,,{\k8}{\k67}¡Uno, {\k54}dos, {\k56}tres, {\k63}cuatro!
+Dialogue: 0,0:00:07.70,0:00:11.30,S,,0,0,0,,{\k8}{\k194}¡Despierta, {\k158}Piloncito!
+Dialogue: 0,0:00:11.62,0:00:14.21,S,,0,0,0,,{\k8}{\k30}Good {\k57}morning, {\k64}sun! \N{\k52}¡Buenos {\k48}días!
+Dialogue: 0,0:00:14.21,0:00:16.70,S,,0,0,0,,{\k8}{\k14}The {\k34}band {\k17}is \N{\k62}here {\k26}to {\k88}play!
+Dialogue: 0,0:00:17.04,0:00:19.05,S,,0,0,0,,{\k8}{\k21}But {\k100}Piloncito's \N{\k72}sleeping,
+Dialogue: 0,0:00:19.05,0:00:21.39,S,,0,0,0,,{\k8}{\k26}he {\k20}could {\k72}sleep \N{\k56}all {\k52}day!
+Dialogue: 0,0:00:21.39,0:00:23.47,S,,0,0,0,,{\k8}{\k56}¡Uno! {\k44}One! \N{\k18}I {\k28}clap {\k23}my {\k31}paws!
+Dialogue: 0,0:00:23.47,0:00:24.39,S,,0,0,0,,{\k8}{\k45}Clap, {\k39}clap!
+Dialogue: 0,0:00:24.39,0:00:26.39,S,,0,0,0,,{\k8}{\k50}¡Dos! {\k45}Two! \N{\k16}I {\k26}jump {\k20}up {\k35}high!
+Dialogue: 0,0:00:26.39,0:00:27.70,S,,0,0,0,,{\k8}{\k46}Jump, {\k77}jump!
+Dialogue: 0,0:00:27.80,0:00:29.90,S,,0,0,0,,{\k8}{\k70}¡Despierta, {\k132}Piloncito!
+Dialogue: 0,0:00:29.90,0:00:32.40,S,,0,0,0,,{\k8}{\k38}Wake {\k50}up, {\k47}wake {\k107}up!
+Dialogue: 0,0:00:32.51,0:00:34.60,S,,0,0,0,,{\k8}{\k70}¡Despierta, {\k131}Piloncito!
+Dialogue: 0,0:00:34.61,0:00:36.37,S,,0,0,0,,{\k8}{\k39}Wake {\k50}up, {\k47}wake {\k32}up!
+Dialogue: 0,0:00:36.37,0:00:37.57,S,,0,0,0,,{\k8}{\k35}Clap, {\k25}clap! \N{\k30}Jump, {\k22}jump!
+Dialogue: 0,0:00:37.57,0:00:39.50,S,,0,0,0,,{\k8}{\k40}¡Buenos {\k35}días! \N{\k25}Hi, {\k29}hi, {\k56}hi!
+Dialogue: 0,0:00:39.55,0:00:41.65,S,,0,0,0,,{\k8}{\k70}¡Despierta, {\k132}Piloncito!
+Dialogue: 0,0:00:41.66,0:00:44.00,S,,0,0,0,,{\k8}{\k38}Wake {\k50}up, {\k48}wake {\k90}up!
+Dialogue: 0,0:00:44.31,0:00:46.68,S,,0,0,0,,{\k8}{\k59}¡Tres! {\k38}Three! \N{\k24}I {\k43}wiggle, {\k65}wiggle!
+Dialogue: 0,0:00:46.68,0:00:47.80,S,,0,0,0,,{\k8}{\k46}Wiggle, {\k58}wiggle!
+Dialogue: 0,0:00:47.81,0:00:49.75,S,,0,0,0,,{\k8}{\k111}Shhh... {\k75}look!
+Dialogue: 0,0:00:49.80,0:00:51.44,S,,0,0,0,,{\k8}{\k26}His {\k37}tail {\k31}is {\k62}tapping!
+Dialogue: 0,0:00:51.44,0:00:52.49,S,,0,0,0,,{\k8}{\k48}Tap, {\k34}tap, {\k15}tap!
+Dialogue: 0,0:00:52.49,0:00:54.40,S,,0,0,0,,{\k8}{\k53}¡Cuatro! {\k130}Four!
+Dialogue: 0,0:00:54.54,0:00:57.00,S,,0,0,0,,{\k8}{\k21}I {\k43}stretch {\k26}up {\k148}tall...
+Dialogue: 0,0:00:57.22,0:00:59.20,S,,0,0,0,,{\k8}{\k48}Good {\k142}morning!
+Dialogue: 0,0:00:59.20,0:01:00.53,S,,0,0,0,,{\k8}{\k29}I {\k32}love {\k30}you {\k34}all!
+Dialogue: 0,0:01:00.53,0:01:03.30,S,,0,0,0,,{\k8}{\k37}¡Ya {\k103}despertó {\k129}Piloncito!
+Dialogue: 0,0:01:03.30,0:01:05.15,S,,0,0,0,,{\k8}{\k42}He's {\k53}up, {\k44}he's {\k38}up!
+Dialogue: 0,0:01:05.16,0:01:07.95,S,,0,0,0,,{\k8}{\k46}¡Ya {\k95}despertó {\k130}Piloncito!
+Dialogue: 0,0:01:07.96,0:01:09.72,S,,0,0,0,,{\k8}{\k41}He's {\k52}up, {\k44}he's {\k31}up!
+Dialogue: 0,0:01:09.72,0:01:10.94,S,,0,0,0,,{\k8}{\k37}Clap, {\k25}clap! \N{\k30}Jump, {\k22}jump!
+Dialogue: 0,0:01:10.94,0:01:12.19,S,,0,0,0,,{\k8}{\k32}Wiggle, {\k26}wiggle! \N{\k59}Stretch!
+Dialogue: 0,0:01:12.19,0:01:14.90,S,,0,0,0,,{\k8}{\k39}¡Ya {\k103}despertó {\k121}Piloncito!
+Dialogue: 0,0:01:14.92,0:01:17.10,S,,0,0,0,,{\k8}{\k41}He's {\k53}up, {\k50}he's {\k66}up!
+Dialogue: 0,0:01:17.23,0:01:18.70,S,,0,0,0,,{\k8}{\k30}¡Otra {\k109}vez!
+Dialogue: 0,0:01:18.75,0:01:19.90,S,,0,0,0,,{\k8}{\k30}One {\k30}more {\k47}time?
+Dialogue: 0,0:01:19.90,0:01:22.35,S,,0,0,0,,{\k8}{\k90}Shhh... {\k39}buenas {\k108}noches.
