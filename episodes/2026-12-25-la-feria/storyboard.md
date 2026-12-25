@@ -1,6 +1,6 @@
 # La Feria: storyboard
 
-**Status:** Draft 1, waiting for the director's approval. Prices checked 2026-12-25.
+**Status:** Used for the finished film. The director said "Make the full film" on 2026-12-25. Differences are listed in `generation-log.md`. Prices checked 2026-12-25.
 
 Five clips make the six scenes. The hook reuses the start of the drop clip, so the two moments match exactly.
 

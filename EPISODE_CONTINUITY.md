@@ -4,7 +4,7 @@ The official record of what has happened in the series. Approved by the director
 
 ## Current state
 
-**No episode has been produced.** The project has no scripts, storyboards, locations, props, running jokes or finished videos. The sections below are empty on purpose.
+**One film, *La Feria*, has a finished cut that is waiting for the director's final approval.** Until then its events are planned, not official.
 
 ## Rules
 
@@ -18,7 +18,7 @@ The official record of what has happened in the series. Approved by the director
 
 | No. | Title | Genre | Rating | Status | Characters | Canon? |
 |---|---|---|---|---|---|---|
-| None | | | | | | |
+| 1 | La Feria | Comedy | Family | Cut 1 made 2026-12-25, waiting for final approval | Canelita (002), Nopalito (001) | Not yet |
 
 ## Approved storylines
 
