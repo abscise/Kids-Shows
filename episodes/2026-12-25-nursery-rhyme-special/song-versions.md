@@ -1,6 +1,6 @@
 # Song versions
 
-Made in Suno, model v6.1, 2026-12-25. 20 song credits in total. None is approved yet.
+Made in Suno, model v6.1, 2026-12-25. 20 song credits in total. **Approved by the director on 2026-12-25: Fiesta A.** WAV downloaded to `output/piloncito/song.wav`, which Git ignores. It can be downloaded again from Suno.
 
 | Version | Suno song | Length |
 |---|---|---|

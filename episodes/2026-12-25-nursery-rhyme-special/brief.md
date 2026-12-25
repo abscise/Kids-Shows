@@ -1,6 +1,6 @@
 # Nursery-rhyme special: brief
 
-**Status:** Stage 3. Lyrics approved. Four Suno versions made on 2026-12-25 and waiting for the director to listen and choose. No animation work before that.
+**Status:** Storyboard stage. The director chose the song Fiesta A on 2026-12-25. Storyboard draft 1 is waiting for approval.
 
 One-time format. The studio's normal format, workflow, cast and style do not change.
 
