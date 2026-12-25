@@ -35,3 +35,13 @@ Wan 3.0, 720p, 9:16, with its own voices and effects.
 - Music and three effects are original, made in code (`production/music.py`). The edit is `production/edit.py`.
 - Changes from the script: "Rule number two" removed, no complete circle, bar close-up added, "tall" captioned as "high".
 - Lessons: pass a finished frame of the same film as the look reference. A wide view from above made the pets look like real dogs.
+
+## Finished cut 2
+
+The director noticed lines being cut off by the next one.
+
+- Clip A ended in the middle of "Por favor". New close-up, clip G, 4 s: `8ca660c2-6126-4755-a8ad-9650a8cbaeea`.
+- Added 0.45 s after "respira", 0.2 s after "take care of you" and 0.15 s after "mareas". The pause after "respira" has room tone (`production/room.py`).
+- 41.6 s. Same format and loudness as cut 1.
+- Build: `G=0.8,4,6.5,1.62,3.65 STEP=2.4 python3 edit.py clip-D3.mp4 5.3`
+- Lesson: ask for the line to end at least one second before the clip does, and check that the sound fades before the last frame.

@@ -18,7 +18,7 @@ The official record of what has happened in the series. Approved by the director
 
 | No. | Title | Genre | Rating | Status | Characters | Canon? |
 |---|---|---|---|---|---|---|
-| 1 | La Feria | Comedy | Family | Cut 1 made 2026-12-25, waiting for final approval | Canelita (002), Nopalito (001) | Not yet |
+| 1 | La Feria | Comedy | Family | Cut 2 made 2026-12-25, waiting for final approval | Canelita (002), Nopalito (001) | Not yet |
 
 ## Approved storylines
 
