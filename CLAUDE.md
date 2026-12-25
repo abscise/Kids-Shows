@@ -169,11 +169,11 @@ block.
 
 **Fixed character block:**
 
-> High-quality 3D cartoon animation. Soft rounded shapes, expressive oversized eyes, appealing character proportions, clean outlines, smooth materials, polished animation. Characters match their approved reference images exactly.
+> Nearly photorealistic 3D animation, like computer-generated talking animals in a live-action family film. True animal anatomy, realistic skin, fur and whiskers, real handmade cloth, gentle readable expressions. No drawn outlines. Characters match their approved reference sheets exactly.
 
 **Comedy and sing-alongs:**
 
-> Bright, glossy look, vibrant primary and candy colors, soft studio lighting, colorful environments, beautiful composition, gentle shadows, friendly expressions, and uncluttered backgrounds.
+> Bright, cheerful look, vibrant primary and candy colors, soft natural lighting, colorful environments, beautiful composition, gentle shadows, friendly expressions, and uncluttered backgrounds.
 
 **Horror (example):**
 

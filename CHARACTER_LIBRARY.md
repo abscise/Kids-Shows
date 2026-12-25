@@ -23,17 +23,17 @@ The official record of every character. Approved by the director on 2026-12-25.
 - They speak **easy Spanglish**, with captions in both languages.
 - They normally walk on **four legs** and stand up when they need their paws. Manguito, Cempa and Piloncito are upright in their approved images, so their reference sheets need both poses.
 - Parents and grandparents will be **new, older pets**. No humans appear on screen. Each new character needs the director's approval.
-- The first reference sheets should be Nopalito, Canelita, Tamalín and Piloncito.
+- The cast uses a **realistic look**, approved on 2026-12-25: nearly photorealistic animals with gentle, readable faces. The original previews are kept as a record of each design. Pets without a realistic reference sheet still need one before they appear in a film.
 
 ## Index
 
 | ID | Name | Species | Signature color | Category | Status |
 |---|---|---|---|---|---|
-| 001 | Nopalito | Dog, Xoloitzcuintle puppy | Green | Main | Approved design |
-| 002 | Canelita | Dog, Chihuahua puppy (girl) | Pink | Main | Approved design |
+| 001 | Nopalito | Dog, Xoloitzcuintle puppy | Green | Main | Reference sheet approved |
+| 002 | Canelita | Dog, Chihuahua puppy (girl) | Pink | Main | Reference sheet approved |
 | 003 | Frijolín | Dog, mixed-breed puppy | Red | Friends | Approved design |
 | 004 | Masita | Dog, shaggy mixed-breed puppy | Yellow | Friends | Approved design |
-| 005 | Tamalín | Dog, sausage-dog mix | Turquoise | Friends | Approved design |
+| 005 | Tamalín | Dog, sausage-dog mix | Turquoise | Friends | Reference sheet approved |
 | 006 | Azulina | Cat | Blue | Friends | Approved design |
 | 007 | Manguito | Cat, orange tabby kitten | Orange | Friends | Approved design |
 | 008 | Cempa | Cat, calico (girl) | Gold | Friends | Approved design |
@@ -59,7 +59,10 @@ Canelita and Nopalito lead the series together.
 - **Approved image:** `CharacterLibrary/ReferenceSheets/001-nopalito/approved-preview.png`
 - **Prompt:** `prompt.txt` in the same folder
 - **Original:** Higgsfield job `380b6d09-e33d-4133-9ac5-f69b84a02db2`, pair0 (left)
-- **Development status:** Approved design. Next: reference sheet, then voice
+- **Reference sheet (realistic version, use this one):** `CharacterLibrary/ReferenceSheets/001-nopalito/reference-sheet.png`, approved 2026-12-25
+- **Sheet prompt:** `reference-sheet-prompt.txt` in the same folder. Higgsfield job `3601dbdf-ead1-4525-8f4b-f021578df8b6`
+- **Sheet notes:** A small pale patch on the chest is part of the approved realistic design. The side, three-quarter and back views were retouched after generation.
+- **Development status:** Reference sheet approved. Next: voice
 
 ### 002: Canelita
 
@@ -76,7 +79,10 @@ Canelita and Nopalito lead the series together.
 - **Approved image:** `CharacterLibrary/ReferenceSheets/002-canelita/approved-preview.png`
 - **Prompt:** `prompt.txt` in the same folder
 - **Original:** Higgsfield job `380b6d09-e33d-4133-9ac5-f69b84a02db2`, pair0 (right)
-- **Development status:** Approved design. Next: reference sheet, then voice
+- **Reference sheet (realistic version, use this one):** `CharacterLibrary/ReferenceSheets/002-canelita/reference-sheet.png`, approved 2026-12-25
+- **Sheet prompt:** `reference-sheet-prompt.txt` in the same folder. Higgsfield job `ac62e24c-b372-4ced-9df5-6252554af073`
+- **Sheet notes:** The bow is at the base of her own left ear, on the right of the picture when she faces us. Three drawings were mirrored to correct this. The green, spiral-eyed face is a comedy version; serious films need a natural queasy look.
+- **Development status:** Reference sheet approved. Next: voice
 
 ### 003: Frijolín
 
@@ -127,8 +133,10 @@ Canelita and Nopalito lead the series together.
 - **Approved image:** `CharacterLibrary/ReferenceSheets/005-tamalin/approved-preview.png`
 - **Prompt:** `prompt.txt` in the same folder
 - **Original:** Higgsfield job `8e4c6afc-90e4-43fa-ae29-a1509a51026a`, pair2 (left)
-- **Development status:** Approved design. Next: reference sheet, then voice
-- **Note:** The preview has a faint ghost image above the head. Fix it on the reference sheet without changing the design. Decide whether the sandals belong on two feet or four.
+- **Reference sheet (realistic version, use this one):** `CharacterLibrary/ReferenceSheets/005-tamalin/reference-sheet.png`, approved 2026-12-25
+- **Sheet prompt:** `reference-sheet-prompt.txt` in the same folder. Higgsfield job `7483b3a8-7871-43ba-a29c-615afb742408`
+- **Sheet notes:** Sandals go on the two back feet only, in every pose.
+- **Development status:** Reference sheet approved. Next: voice
 
 ### 006: Azulina
 
