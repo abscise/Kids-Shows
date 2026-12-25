@@ -21,6 +21,7 @@ Read these before any story or character work:
   rules. Read it when a video is completed.
 - `PUBLISHING_LOG.md`: what was posted, where and when.
 - `PUBLISHING_WORKFLOW.md`: how the `/publish` command works.
+- `POSTING_SCHEDULE_RESEARCH.md`: when to post on each platform, and our results.
 
 Add only approved or verified information, and write "Needs confirmation" for
 the rest. If a request mentions an earlier event that is not in the continuity
@@ -123,6 +124,10 @@ short as a test and say so.
 - Upload, schedule or post **only** after the user types `/publish now` (or a
   platform version of it) **and** then approves the exact review it shows.
 - Finishing or approving a video, song or cover never authorizes publishing.
+- YouTube uploads are always Shorts (`YOUTUBE_SHORTS`). Never call one published
+  until YouTube shows it as a Short.
+- Research posting times for each platform before proposing them. The user
+  approves every date and time.
 - No background or automatic publishing, and no scheduled tasks that publish.
 - Change `PUBLISHING_LOG.md` only through the command's script. Never erase its
   history. Never call a post successful until the platform confirms it.

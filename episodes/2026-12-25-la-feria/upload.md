@@ -11,7 +11,7 @@
 
 ## Platform versions
 
-Review shown on 2026-12-25. **Proposed, not approved.** Lines marked NEW were not in the approved text above.
+Review shown on 2026-12-25. **Not approved yet.** The director chose to post *¡Despierta, Piloncito!* first. Lines marked NEW were not in the approved text above.
 
 - **TikTok caption:** as approved. **Hashtags:** as approved.
 - **Instagram caption (NEW):** We all have a Canelita in the family. 😳🎢 "Tranquilo. I'll take care of you." Who's yours? ¿Quién es la Canelita de tu familia?
@@ -20,4 +20,4 @@ Review shown on 2026-12-25. **Proposed, not approved.** Lines marked NEW were no
 - **YouTube hashtags (NEW):** #Shorts #LaFeria #Spanglish #Chihuahua #Animation. **Category:** Film & Animation
 - **Pinned comment (NEW, by hand):** Team Canelita or Team Nopalito? 🎢 ¿Gritas o te congelas?
 - **Cover frame for TikTok and Instagram (NEW):** 1.2 seconds
-- **Proposed time:** Sunday, December 27, 2026, 5:00 PM Pacific
+- **Time:** to be proposed from `POSTING_SCHEDULE_RESEARCH.md` at the next review

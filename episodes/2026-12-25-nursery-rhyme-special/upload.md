@@ -18,7 +18,7 @@
 
 ## Platform versions
 
-Review shown on 2026-12-25. **Proposed, not approved.** Lines marked NEW were not in the approved text above.
+Review shown on 2026-12-25. **Approved by the director on 2026-12-25.** YouTube and Instagram are scheduled. TikTok's time is waiting for approval. Lines marked NEW were not in the approved text above.
 
 - **TikTok caption and hashtags:** as approved.
 - **Instagram caption (NEW):** For every little sleepyhead in la familia. 😴🐱 Piloncito won't wake up, so clap, jump, wiggle and stretch with us. ¡Uno, dos, tres, cuatro! ¿Quién es el dormilón de tu casa? Who's the sleepyhead in your house?
@@ -26,4 +26,4 @@ Review shown on 2026-12-25. **Proposed, not approved.** Lines marked NEW were no
 - **YouTube title, description and hashtags:** as approved. **Category (NEW):** Music
 - **Pinned comment:** as approved, by hand on TikTok and Instagram
 - **Cover frame for TikTok and Instagram (NEW):** 33 seconds
-- **Proposed time:** Saturday, December 26, 2026, 9:00 AM Pacific
+- **Scheduled:** YouTube and Instagram, Saturday, December 26, 2026, 9:00 AM Pacific

@@ -19,7 +19,7 @@ The director typed: `/publish $ARGUMENTS`
 | Anything else, or nothing | Show the command list from this table in plain words and stop |
 
 Script, run from the project root:
-`python3 .claude/skills/publish/scripts/publog.py <status|scan|check|add|set>` (`--help` shows the options).
+`python3 .claude/skills/publish/scripts/publog.py <status|scan|check|add|set|shorts>` (`--help` shows the options).
 It only reads and writes `PUBLISHING_LOG.md`. Never edit statuses or history by hand.
 
 ## Rules that always apply
@@ -62,12 +62,22 @@ Look at the tools that are really available, and read `PUBLISHING_WORKFLOW.md` f
 
 Follow `SOCIAL_MEDIA_PUBLISHING_GUIDE.md` and start from the approved `upload.md`. Give each platform its own caption and hashtags. If a platform's version is missing, write it and mark it as new. Do not silently change approved text.
 
+**YouTube is always a Short.** Upload with type `short`, never as a regular video. It must be vertical 1080x1920 and no longer than YouTube's current Shorts limit (3 minutes when checked on 2026-12-25; check again if that is over three months old). `scan` tests this. `#Shorts` alone does not make a video a Short. If it is not eligible, report it and leave YouTube out.
+
+**Posting times.** Before proposing any time:
+
+1. Read `POSTING_SCHEDULE_RESEARCH.md`. Get our own results first (Buffer's post metrics, or analytics the director sends) and add them to its results table.
+2. Research again if it is over a month old or does not cover this kind of video. Search each platform separately, for this audience: families, parents, children's music, English and Spanish speakers in the United States. Record source, date and disagreements.
+3. Recommend a time for each platform on its own evidence. Do not use one time for all platforms just for convenience. Use Pacific Time and show Eastern too, unless our audience data says otherwise.
+4. Label general studies, audience evidence and our own results separately. Give a confidence level. Never invent numbers or promise results.
+
 ### 5. Show the review, then STOP
 
 Send the video and the cover with SendUserFile. For each video show:
 
 - title, file name and length
-- for each platform: exact title or caption, hashtags, cover, pinned comment, audience setting, AI label, visibility and proposed time with its time zone
+- for each platform: exact title or caption, hashtags, cover, pinned comment, audience setting, AI label, visibility
+- for each platform: recommended day, time and time zone, the reason, the sources and the confidence level
 - the connection that will post it, and anything it cannot do (for example, a cover image or a pinned comment)
 - the duplicate check result, including what could not be checked
 
@@ -89,7 +99,8 @@ For each approved video and platform, one at a time:
 3. Wait for the platform's own confirmation. "Accepted" or "processing" is not success.
 4. Record it at once:
    - confirmed live: `PUBLISHED --verified` with the URL and ID
-   - confirmed in the schedule: `SCHEDULED` with the ID and `--at`
+   - **YouTube:** run `shorts <video id>` first. Only `SHORT` counts. Then use `--youtube-id` and `--visibility`. For `NOT_A_SHORT` or `UNKNOWN`, set `NEEDS_VERIFICATION` and report it. Never call it a published Short
+   - confirmed in the schedule: read the post back, compare its real time with the approved time, then `SCHEDULED` with the ID and `--at` (and `--visibility` for YouTube)
    - clearly rejected: `FAILED` with the reason
    - timeout or unclear: `NEEDS_VERIFICATION`. Look on the platform before anything else. **Never resend blindly.**
 5. One platform failing does not change the others. A retry covers only the failed platform. A changed post needs a new approval.

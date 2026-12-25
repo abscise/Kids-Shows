@@ -5,13 +5,17 @@
   publog.py scan [tiktok|instagram|youtube|all]
   publog.py check
   publog.py add --episode DIR --file MP4 --title T [--song S] [--created YYYY-MM-DD]
+  publog.py shorts YOUTUBE_VIDEO_ID        checks that YouTube shows it as a Short
   publog.py set VIDEO_ID PLATFORM STATUS [--url U] [--id I] [--at TIME] [--verified] [--note N] [--correction]
+                [--visibility public|unlisted|private] [--youtube-id ID]
 """
-import argparse, datetime, hashlib, json, os, pathlib, re, subprocess, sys, urllib.request
+import argparse, datetime, hashlib, json, os, pathlib, re, subprocess, sys, urllib.error, urllib.request
 
 ROOT = pathlib.Path(os.environ.get("PUBLOG_ROOT") or pathlib.Path(__file__).resolve().parents[4])
 LOG = ROOT / "PUBLISHING_LOG.md"
-PLATFORMS = ["TikTok", "Instagram", "YouTube"]
+YT = "YOUTUBE_SHORTS"  # every YouTube upload is a Short
+PLATFORMS = ["TikTok", "Instagram", YT]
+YTF = ["YouTube video ID", "YouTube URL", "YouTube upload date", "YouTube visibility", "Shorts verification"]
 STATUSES = ["NOT_PUBLISHED", "PENDING_APPROVAL", "SCHEDULED", "PUBLISHED", "FAILED", "NEEDS_VERIFICATION"]
 HANDLE = "patitasdelrancho"
 YT_FEED = "https://www.youtube.com/feeds/videos.xml?channel_id=UCsGGFFjZgJSVPsSBaUNL1oA"
@@ -27,6 +31,7 @@ def cells(line): return [c.strip() for c in line.strip().strip("|").split("|")]
 
 
 def platform(name):
+    if name.lower() in ("youtube", "shorts", "youtube_shorts"): return YT
     for p in PLATFORMS:
         if p.lower() == name.lower(): return p
     die(f"unknown platform '{name}'. Use tiktok, instagram or youtube.")
@@ -108,6 +113,34 @@ def package(ep):
     return bad
 
 
+def shorts_eligible(i):
+    """YouTube's rule for new uploads: vertical or square, up to 3 minutes."""
+    if not i or not i["v"]: return "Not eligible: unreadable"
+    w, h, d = i["v"]["width"], i["v"]["height"], i["dur"]
+    return f"Eligible ({w}x{h}, {d:.1f} s)" if h >= w and d <= 180 else f"NOT ELIGIBLE ({w}x{h}, {d:.1f} s)"
+
+
+class NoRedirect(urllib.request.HTTPRedirectHandler):
+    def redirect_request(self, *a): return None
+
+
+def shorts_check(yid):
+    """SHORT, NOT_A_SHORT or UNKNOWN. YouTube serves Shorts at /shorts/ID and redirects regular videos to /watch."""
+    if not re.fullmatch(r"[\w-]{11}", yid): return "UNKNOWN", "not a YouTube video ID"
+    try: fetch(f"https://www.youtube.com/oembed?format=json&url=https://www.youtube.com/watch?v={yid}")
+    except Exception as x: return "UNKNOWN", f"YouTube does not show a public video with this ID ({x})"
+    q = urllib.request.Request(f"https://www.youtube.com/shorts/{yid}", headers={"User-Agent": "Mozilla/5.0"})
+    try:
+        with urllib.request.build_opener(NoRedirect).open(q, timeout=25) as h: return ("SHORT", "opens as a Short") if h.status == 200 else ("UNKNOWN", f"answer {h.status}")
+    except urllib.error.HTTPError as e:
+        if e.code in (301, 302, 303, 307, 308) and "/watch" in (e.headers.get("Location") or ""): return "NOT_A_SHORT", "YouTube opens it as a regular video"
+        return "UNKNOWN", f"answer {e.code}"
+    except Exception as x: return "UNKNOWN", str(x)
+
+
+def cmd_shorts(a): print(*shorts_check(a.youtube_id), sep=": ")
+
+
 def cmd_status(_):
     _, vs = load()
     print("| Video | TikTok | Instagram | YouTube |\n|---|---|---|---|")
@@ -129,12 +162,15 @@ def cmd_scan(a):
         f = ROOT / v["fields"]["File"]; ep = v["fields"]["Episode folder"]; bad = package(ep)
         if not f.exists(): bad.append(f"video file is not here ({v['fields']['File']}); ask the director to attach it")
         elif sha(f) != v["fields"]["File fingerprint (SHA-256)"]: bad.append("video file differs from the approved one")
-        else: bad += problems(f)[0]
+        else:
+            b, i = problems(f); bad += b
+            if YT in want: print(f"{v['id']} Shorts rule: {shorts_eligible(i)}")
         print(f"{v['id']} {v['title']}: " + ("READY FILES" if not bad else "BLOCKED: " + "; ".join(bad)))
         for p in want:
             s = v["p"][p][1]
             act = {"NOT_PUBLISHED": "prepare", "FAILED": "check the platform first, then prepare a retry", "PENDING_APPROVAL": "show the review again",
                    "PUBLISHED": "exclude, already published", "SCHEDULED": "exclude, already scheduled", "NEEDS_VERIFICATION": "ask the director first"}[s]
+            if p == YT and f.exists() and "prepare" in act and not shorts_eligible(probe(f)).startswith("Eligible"): act = "blocked: not eligible as a Short"
             if bad and "prepare" in act: act = "blocked, see above"
             print(f"  {p}: {s} -> {act}")
     known = {v["fields"]["Episode folder"].rstrip("/") for v in vs.values()}
@@ -169,11 +205,11 @@ def cmd_check(_):
     n = lambda p: sum(v["p"][p][1] == "PUBLISHED" for v in L)
     try:
         e = re.findall(r"<yt:videoId>(.*?)</yt:videoId>.*?<title>(.*?)</title>", fetch(YT_FEED), re.S)
-        print(f"YouTube public feed: {len(e)} video(s) (it shows at most the latest 15); log: {n('YouTube')} published")
-        known = {v["p"]["YouTube"][4] for v in L} | {v["p"]["YouTube"][3] for v in L}
+        print(f"YouTube public feed: {len(e)} video(s) (it shows at most the latest 15); log: {n(YT)} published")
+        known = {v["p"][YT][3] for v in L} | {v["fields"].get(YTF[0], "") for v in L}
         for i, t in e:
             if not any(i in k for k in known): flag(f"YouTube has '{t}' (https://www.youtube.com/watch?v={i}) that is not in the log")
-        if len(e) < min(n("YouTube"), 15): flag("YouTube shows fewer videos than the log")
+        if len(e) < min(n(YT), 15): flag("YouTube shows fewer videos than the log")
     except Exception as x: print(f"YouTube public feed: UNKNOWN ({x})")
     try:
         m = re.search(r'"videoCount":"?(\d+)', fetch(f"https://www.tiktok.com/@{HANDLE}"))
@@ -201,6 +237,7 @@ def cmd_add(a):
     vid = f"PDR-{max([int(k[4:]) for k in vs] or [0]) + 1:03d}"
     s = [f"## {vid}: {cell(a.title)}", "", "| Field | Value |", "|---|---|", row("Song", a.song or "None"), row("Episode folder", f"`{ep}`"), row("File", f"`{a.file}`"),
          row("Created", a.created or datetime.date.today()), row("Duration", f"{i['dur']:.1f} seconds"), row("File fingerprint (SHA-256)", f"`{h}`"), row("Visual fingerprint", f"`{l or '-'}`"),
+         row(YTF[0], ""), row(YTF[1], ""), row(YTF[2], ""), row(YTF[3], ""), row(YTF[4], shorts_eligible(i) + ". Not verified: not on YouTube yet"),
          "", PHEAD, "|---|---|---|---|---|---|---|"] + [row(p, "NOT_PUBLISHED", "", "", "", "", "") for p in PLATFORMS]
     text = text.replace("\n" + HIST, "\n" + "\n".join(s) + "\n\n" + HIST, 1)
     save(text.rstrip("\n") + "\n" + row(now(), vid, "All", "Added to the log", "") + "\n"); print(f"Added {vid}: {a.title}")
@@ -213,8 +250,16 @@ def cmd_set(a):
     c = vs[a.video]["p"][p]; old = c[1]; new = list(c)
     url, pid = a.url or (c[3] if c[3] != "-" else ""), a.id or (c[4] if c[4] != "-" else "")
     if a.url and not a.url.startswith("https://"): die("the post URL must start with https://")
-    if a.status == "PUBLISHED" and not (a.verified and (url or pid)): die("PUBLISHED needs --verified and a post URL or ID confirmed by the platform.")
+    if a.status == "PUBLISHED" and not (a.verified and (url or pid or a.youtube_id)): die("PUBLISHED needs --verified and a post URL or ID confirmed by the platform.")
     if a.status == "SCHEDULED" and not (pid and a.at): die("SCHEDULED needs the post ID and --at.")
+    yt = {}
+    if p == YT and a.visibility: yt[YTF[3]] = a.visibility
+    if p == YT and a.status == "PUBLISHED":
+        if not (a.youtube_id and a.visibility): die("a Short needs --youtube-id and --visibility.")
+        res, why = shorts_check(a.youtube_id)
+        if res != "SHORT": die(f"{res}: {why}. Do not call it a published Short. Use NEEDS_VERIFICATION and tell the director.")
+        url = url or f"https://www.youtube.com/shorts/{a.youtube_id}"
+        yt.update({YTF[0]: a.youtube_id, YTF[1]: url, YTF[2]: a.at or now(), YTF[4]: f"VERIFIED as a Short on {now()}"})
     if a.status in ("FAILED", "NEEDS_VERIFICATION") and not a.note: die(f"{a.status} needs --note with the reason.")
     if old == "PUBLISHED" and (a.status != "PUBLISHED" or (a.url and a.url != c[3] != "-") or (a.id and a.id != c[4] != "-")) and not (a.correction and a.note):
         die("this is already PUBLISHED. Changing it needs the director's word, then --correction and --note.")
@@ -222,6 +267,7 @@ def cmd_set(a):
     new[1:] = [a.status, a.at or (now() if a.status == "PUBLISHED" and c[2] == "-" else c[2]), url, pid, now() if a.verified else c[5], a.note or ("" if a.status != old else c[6])]
     head, tail = text.split(f"## {a.video}: ", 1); body, rest = tail.split("\n## ", 1)
     lines = [row(*new) if l.startswith("|") and cells(l)[0] == p else l for l in body.split("\n")]
+    lines = [row(cells(l)[0], yt[cells(l)[0]]) if l.startswith("|") and cells(l)[0] in yt else l for l in lines]
     text = head + f"## {a.video}: " + "\n".join(lines) + "\n## " + rest
     save(text.rstrip("\n") + "\n" + row(now(), a.video, p, f"{old} -> {a.status}", " ".join(x for x in (a.url, a.id, a.note) if x)) + "\n")
     print(f"{a.video} {p}: {old} -> {a.status}")
@@ -231,7 +277,9 @@ ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDe
 sp.add_parser("status").set_defaults(f=cmd_status); sp.add_parser("check").set_defaults(f=cmd_check)
 q = sp.add_parser("scan"); q.add_argument("platform", nargs="?"); q.set_defaults(f=cmd_scan)
 q = sp.add_parser("add"); [q.add_argument("--" + x, required=x in ("episode", "file", "title")) for x in ("episode", "file", "title", "song", "created")]; q.set_defaults(f=cmd_add)
-q = sp.add_parser("set"); [q.add_argument(x) for x in ("video", "platform", "status")]; [q.add_argument("--" + x) for x in ("url", "id", "at", "note")]
+q = sp.add_parser("set"); [q.add_argument(x) for x in ("video", "platform", "status")]; [q.add_argument("--" + x) for x in ("url", "id", "at", "note", "youtube-id")]
+q.add_argument("--visibility", choices=["public", "unlisted", "private"])
 [q.add_argument("--" + x, action="store_true") for x in ("verified", "correction")]; q.set_defaults(f=cmd_set)
+q = sp.add_parser("shorts"); q.add_argument("youtube_id"); q.set_defaults(f=cmd_shorts)
 if __name__ == "__main__":
     a = ap.parse_args(); a.f(a)
