@@ -1,6 +1,6 @@
 # ¡Despierta, Piloncito!: upload text
 
-**Status:** Proposed. Waiting for the director's approval. Published: no. The video itself was approved on 2026-12-25.
+**Status:** Approved by the director on 2026-12-25, with the cover. Published: no.
 
 1. **Recommended title:** ¡Despierta, Piloncito! 🐱 | Wake Up Song | Spanglish Sing-Along for Kids
 2. **Alternative title:** ¡Despierta, Piloncito! 🐱 | Wake Up Song | Canción Infantil en Spanglish

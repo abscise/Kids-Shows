@@ -1,6 +1,6 @@
 # Nursery-rhyme special: brief
 
-**Status:** Completed. The director approved version 2 on 2026-12-25. Cover and upload text are proposed. Not published yet.
+**Status:** Completed. The director approved version 2 on 2026-12-25. The cover and publishing package are approved too. Not published yet.
 
 One-time format. The studio's normal format, workflow, cast and style do not change.
 
