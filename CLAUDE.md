@@ -17,6 +17,8 @@ Read these before any story or character work:
 - `CHARACTER_LIBRARY.md`: cast, designs, palettes, images, status.
 - `EPISODE_CONTINUITY.md`: what has happened, and what is only planned.
 - `CULTURAL_RESEARCH.md`: findings, sources, rules and the idea bank.
+- `SOCIAL_MEDIA_PUBLISHING_GUIDE.md`: titles, captions, hashtags and platform
+  rules. Read it when a video is completed.
 
 Add only approved or verified information, and write "Needs confirmation" for
 the rest. If a request mentions an earlier event that is not in the continuity
@@ -91,7 +93,8 @@ Deliver 1080x1920, 9:16. Stop for approval wherever it says **OK**.
 7. **Animation:** the other clips. Ask before a redo that costs credits.
 8. **Audio:** voices, effects, original music. **OK** for new voices.
 9. **Assembly:** captions in both languages, mix, final cut. **OK**
-10. **Packaging:** title, caption, hashtags, cover, audience setting. **OK**
+10. **Packaging:** cover, audience setting and the publishing package from
+    `SOCIAL_MEDIA_PUBLISHING_GUIDE.md`, prepared automatically. **OK**
     The user publishes.
 
 ### Final delivery
@@ -173,7 +176,8 @@ creative details yourself rather than asking the user for them.
 7. Generate the song, then the scenes in order. Check the first scene against
    the reference sheet before the rest, and fix a bad scene before moving on.
 8. Assemble, review the finished video, and send it to the user.
-9. Packaging: title, thumbnail concept and prompt, description, 15 tags,
+9. Packaging: the publishing package from `SOCIAL_MEDIA_PUBLISHING_GUIDE.md`,
+   prepared automatically, plus title, thumbnail concept and prompt, description, 15 tags,
    playlist, category.
 
 ## Style blocks
