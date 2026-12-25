@@ -84,6 +84,7 @@ For each approved video and platform, one at a time:
 1. Check the log and the platform again, right before posting.
 2. Upload and post with exactly the approved settings. Read the prepared post back before sending, where the tool allows it.
    - **YouTube:** always send the audience setting explicitly. Buffer's default is *not* made for kids.
+   - **Timing:** always send the approved mode explicitly (now, or the exact time). Buffer's default adds the post to a queue that publishes later. A Buffer draft also counts as an upload, so it needs approval too.
    - **AI label:** always send it explicitly. If the tool cannot set it, stop and tell the director.
 3. Wait for the platform's own confirmation. "Accepted" or "processing" is not success.
 4. Record it at once:

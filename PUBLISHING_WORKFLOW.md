@@ -42,24 +42,26 @@ Checked on 2026-12-25. Check again each time.
 
 | Connection | State | Reaches |
 |---|---|---|
-| Buffer | **Connected to the director's Claude account.** Not tested: its tools were not loaded in the session that built this, so use a new session. Which channels are linked inside Buffer: needs confirmation | TikTok, Instagram and YouTube, once each channel is linked inside Buffer |
+| Buffer | **Connected.** TikTok, Instagram (business account) and YouTube channels are linked and active. No posts in Buffer yet. Posting is not tested | TikTok, Instagram and YouTube |
 | Higgsfield's TikTok posting | Tool available, **no TikTok account linked** | TikTok only. The director presses the final button in its form |
 | Instagram, YouTube directly | No connection. Use Buffer | - |
 
-Before the first post: link the TikTok, Instagram and YouTube accounts inside Buffer, then start a new session so its tools load. Passwords and keys never go in the chat or this public repository.
+Uploading a file from a cloud session needs `uploads.buffer.com` in the environment's allowed hosts. Passwords and keys never go in the chat or this public repository.
 
 ### Known limits
 
-From search summaries of Buffer's own pages. Not yet tested with our account.
+From Buffer's own tool descriptions, read on 2026-12-25. Not yet tested with a real post.
 
 | Topic | What we know |
 |---|---|
-| Made for Kids (YouTube) | Can be set, but **the default is off**. Always send it |
-| AI label | Can be set for YouTube and TikTok. **Instagram: not confirmed.** It may have to be turned on in the app |
-| Cover image | Buffer's help says a separate cover cannot be uploaded; a frame from the video is chosen. Its developer pages mention a thumbnail link. **Test first.** Otherwise add the cover in each app |
-| Pinned comment | Buffer offers a first comment on Instagram (paid plans), with a reported bug. Otherwise the director adds it by hand |
-| Video upload | By public link, or a newer direct upload. A public link means anyone with the link can open the file, so it is made only after approval |
-| Plan limits and price | Needs confirmation |
+| Made for Kids (YouTube) | Can be set. **Always send it**: Buffer's documentation says the default is off |
+| AI label | Can be set on all three platforms. **Always send it** |
+| Cover image | No separate cover file. TikTok and Instagram: choose a frame from the video. YouTube: no choice in Buffer. Our covers must be added in each app, where the app allows it |
+| Pinned comment | Instagram only, as a first comment, on paid plans. Otherwise the director adds it by hand |
+| Visibility | YouTube: public, private or unlisted. TikTok and Instagram: no setting in Buffer |
+| Timing | Now, or at an exact time. **Always state it**: with no choice, Buffer adds the post to its queue and publishes it later |
+| Video upload | Direct upload up to 100 MB, only after approval |
+| Current plan | 3 channels and 10 scheduled posts |
 
 ## Video files
 
