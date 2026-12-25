@@ -4,7 +4,7 @@ The official record of what has happened in the series. Approved by the director
 
 ## Current state
 
-**One film, *La Feria*, has a finished cut that is waiting for the director's final approval.** Until then its events are planned, not official.
+**One film is complete: EP001, *La Feria*.** The director approved the final version on 2026-12-25, so its events are official.
 
 ## Rules
 
@@ -18,18 +18,34 @@ The official record of what has happened in the series. Approved by the director
 
 | No. | Title | Genre | Rating | Status | Characters | Canon? |
 |---|---|---|---|---|---|---|
-| 1 | La Feria | Comedy | Family | Cut 2 made 2026-12-25, waiting for final approval | Canelita (002), Nopalito (001) | Not yet |
+| EP001 | La Feria | Comedy | Family | Completed, approved 2026-12-25. Not published yet | Canelita (002), Nopalito (001) | Yes, main story |
 
-## Approved storylines
+## Completed episodes
 
-None.
+### EP001: La Feria
+
+- **Status:** Completed
+- **Approved on:** 2026-12-25
+- **Genre and tone:** Comedy
+- **Audience rating:** Family. Not "Made for Kids."
+- **Length and format:** 41.6 seconds, vertical 1080x1920
+- **Canon:** Main story
+- **Characters (IDs):** Canelita (002), Nopalito (001)
+- **Location and props:** Small-town fair, wooden roller coaster, red car with a safety bar
+- **Story summary:** Canelita promises to take care of a nervous Nopalito on the roller coaster. At the drop she freezes with fear and he loves it. Afterward she pretends she is fine, walks off in a dizzy curve and ends up back in the car. The bar locks for a second ride.
+- **Important events:** Canelita secretly gets dizzy. Nopalito discovers he loves roller coasters.
+- **Key dialogue:** "Tranquilo. I'll take care of you." "¿Mareada, yo? Por favor." "¿Otra vez? ¡Qué valiente!" "Ay, no."
+- **Character development:** Nopalito still believes Canelita is brave. She has not admitted she was scared.
+- **References to earlier episodes:** None
+- **Left unresolved:** The second ride has just begun.
+- **Future possibilities:** *Sana, Sana* (not approved)
+- **Files and job IDs:** `episodes/2026-12-25-la-feria/`
 
 ## Planned order (scripts not approved)
 
-1. *La Feria*: Canelita rides the roller coaster. Story approved 2026-12-25 (`episodes/2026-12-25-la-feria/story.md`). Once the film is finished, two facts become official: Canelita secretly gets dizzy, and Nopalito loves roller coasters.
-2. *Sana, Sana*: the sequel, where she feels sick afterward.
+1. *Sana, Sana*: the sequel, where she feels sick afterward.
 
-Neither has happened in the story yet. Each still needs its own approval at every step.
+It has not happened in the story yet and still needs approval at every step.
 
 ## Selected but not produced
 
@@ -50,11 +66,11 @@ Every film is marked **Main story** or **Standalone**. Only main-story events ca
 
 | Tracker | Entries |
 |---|---|
-| Locations | None |
-| Props | None |
+| Locations | The fair and its wooden roller coaster (EP001) |
+| Props | Red coaster car with a safety bar (EP001) |
 | Running jokes | None |
-| Character development | None |
-| Unresolved storylines | None |
+| Character development | Canelita secretly gets dizzy. Nopalito loves roller coasters (EP001) |
+| Unresolved storylines | Canelita is locked in for a second ride (EP001) |
 | Future story possibilities | See the idea bank in `CULTURAL_RESEARCH.md`. None is approved. |
 
 ## Episode entry template

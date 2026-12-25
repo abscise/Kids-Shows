@@ -36,7 +36,7 @@ Wan 3.0, 720p, 9:16, with its own voices and effects.
 - Changes from the script: "Rule number two" removed, no complete circle, bar close-up added, "tall" captioned as "high".
 - Lessons: pass a finished frame of the same film as the look reference. A wide view from above made the pets look like real dogs.
 
-## Finished cut 2
+## Finished cut 2 (final, approved by the director 2026-12-25)
 
 The director noticed lines being cut off by the next one.
 
