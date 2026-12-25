@@ -177,7 +177,7 @@ creative details yourself rather than asking the user for them.
    the reference sheet before the rest, and fix a bad scene before moving on.
 8. Assemble, review the finished video, and send it to the user.
 9. Packaging: the publishing package from `SOCIAL_MEDIA_PUBLISHING_GUIDE.md`,
-   prepared automatically, plus title, thumbnail concept and prompt, description, 15 tags,
+   prepared automatically, plus a thumbnail concept and prompt, 15 tags,
    playlist, category.
 
 ## Style blocks

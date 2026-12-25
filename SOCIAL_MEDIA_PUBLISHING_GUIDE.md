@@ -134,7 +134,7 @@ Before recommending a package, confirm that:
 
 - [ ] Every hashtag truly describes this video.
 - [ ] There are no unrelated trending or misleading hashtags.
-- [ ] No platform has more than 5 hashtags, and none say nearly the same thing twice.
+- [ ] No platform has more than 5 hashtags, and the set is not too repetitive.
 - [ ] The language of the title, caption and hashtags fits the song.
 - [ ] The set suits the intended audience, and children's hashtags appear only on children's videos.
 - [ ] Broad and specific hashtags are balanced.
