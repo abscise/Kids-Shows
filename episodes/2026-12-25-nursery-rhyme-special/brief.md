@@ -1,6 +1,6 @@
 # Nursery-rhyme special: brief
 
-**Status:** Stage 1. Five song concepts pitched, waiting for the director's choice. Nothing generated.
+**Status:** Stage 2. The director chose *¡Despierta, Piloncito!* on 2026-12-25. Lyrics draft 1 in `lyrics.md`, waiting for approval. Nothing generated.
 
 One-time format. The studio's normal format, workflow, cast and style do not change.
 
