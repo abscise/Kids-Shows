@@ -6,6 +6,8 @@ The official record of what has happened in the series. Approved by the director
 
 **One film is complete: EP001, *La Feria*.** The director approved the final version on 2026-12-25, so its events are official.
 
+**One standalone special is complete:** *¡Despierta, Piloncito!*, a sing-along approved on 2026-12-25. Its events do not carry forward.
+
 ## Rules
 
 1. Record only what is in a project file or explicitly approved by the director.
@@ -19,6 +21,7 @@ The official record of what has happened in the series. Approved by the director
 | No. | Title | Genre | Rating | Status | Characters | Canon? |
 |---|---|---|---|---|---|---|
 | EP001 | La Feria | Comedy | Family | Completed, approved 2026-12-25. Not published yet | Canelita (002), Nopalito (001) | Yes, main story |
+| Special | ¡Despierta, Piloncito! | Musical, sing-along | Made for Kids | Completed, approved 2026-12-25. Not published yet | Piloncito (010), Canelita (002), Nopalito (001), Tamalín (005) | No, standalone |
 
 ## Completed episodes
 
@@ -40,6 +43,19 @@ The official record of what has happened in the series. Approved by the director
 - **Left unresolved:** The second ride has just begun.
 - **Future possibilities:** *Sana, Sana* (not approved)
 - **Files and job IDs:** `episodes/2026-12-25-la-feria/`
+
+### Special: ¡Despierta, Piloncito!
+
+- **Status:** Completed
+- **Approved on:** 2026-12-25
+- **Genre and tone:** Musical, gentle and playful
+- **Audience rating:** Ages 1 to 5. Made for Kids.
+- **Length and format:** 82.4 seconds, vertical 1080x1920. One-time format
+- **Canon:** Standalone
+- **Characters (IDs):** Piloncito (010), Canelita (002), Nopalito (001), Tamalín (005)
+- **Location and props:** Colorful village street with a round wooden stage, basket, striped blanket, red drum, pink concha
+- **Story summary:** Three dogs sing, clap, jump and wiggle to wake Piloncito. He finally stretches and joins the dance. The dogs fall asleep in his basket and he whispers "buenas noches."
+- **Files and job IDs:** `episodes/2026-12-25-nursery-rhyme-special/`
 
 ## Planned order (scripts not approved)
 

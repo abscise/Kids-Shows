@@ -1,6 +1,6 @@
 # Nursery-rhyme special: brief
 
-**Status:** Final review. The complete film, version 2 (new concha), is with the director. Not approved yet.
+**Status:** Completed. The director approved version 2 on 2026-12-25. Cover and upload text are proposed. Not published yet.
 
 One-time format. The studio's normal format, workflow, cast and style do not change.
 
