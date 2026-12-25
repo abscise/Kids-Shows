@@ -21,7 +21,7 @@ The official record of every character. Approved by the director on 2026-12-25.
 
 - All 10 pets are **friends who live on one street**.
 - They speak **easy Spanglish**, with captions in both languages.
-- They normally walk on **four legs** and stand up when they need their paws. Manguito, Cempa and Piloncito are upright in their approved images, so their reference sheets need both poses.
+- They normally walk on **four legs** and stand up when they need their paws. Manguito and Cempa are upright in their approved images, so their reference sheets need both poses.
 - Parents and grandparents will be **new, older pets**. No humans appear on screen. Each new character needs the director's approval.
 - The cast uses a **realistic look**, approved on 2026-12-25: nearly photorealistic animals with gentle, readable faces. The original previews are kept as a record of each design. Pets without a realistic reference sheet still need one before they appear in a film.
 
@@ -38,7 +38,7 @@ The official record of every character. Approved by the director on 2026-12-25.
 | 007 | Manguito | Cat, orange tabby kitten | Orange | Friends | Approved design |
 | 008 | Cempa | Cat, calico (girl) | Gold | Friends | Approved design |
 | 009 | Jamaiquita | Cat, fluffy | Purple | Friends | Approved design |
-| 010 | Piloncito | Cat, kitten | Rainbow | Friends | Approved design |
+| 010 | Piloncito | Cat, kitten | Green, white and red | Friends | Reference sheet approved |
 
 Canelita and Nopalito lead the series together.
 
@@ -214,15 +214,18 @@ Canelita and Nopalito lead the series together.
 - **Appearance (seen in image):** Chocolate-brown coat, cream muzzle and tail tip.
 - **Proportions (seen in image):** Chubby, large head, short legs. Stands on two legs.
 - **Face (seen in image):** Half-closed amber eyes, light eyebrows, pink nose.
-- **Palette (sampled, approximate):** Coat #7B4232 and #5F2E1F, cream #E8D1B5, serape #C13620, #E6972F, #4F8944, #5C96B4 and #45428E
-- **Clothing and accessories (seen in image):** Rainbow serape poncho with tassels.
+- **Palette (sampled, approximate):** Coat #7B4232 and #5F2E1F, cream #E8D1B5, serape now green #007042, white #F6F1E6 and red #C81826
+- **Clothing and accessories (seen in image):** Rainbow serape poncho with tassels in the original picture. Now green, white and red.
 - **Personality:** Sleepy and sweet.
 - **Relationships:** Friend and neighbor of the other pets. Closer bonds: Needs confirmation
 - **Age and voice:** Needs confirmation
 - **Approved image:** `CharacterLibrary/ReferenceSheets/010-piloncito/approved-preview.png`
 - **Prompt:** `prompt.txt` in the same folder
 - **Original:** Higgsfield job `e15f11d9-787c-41df-8aae-b02e4a957db5`, pair4 (right)
-- **Development status:** Approved design. Next: reference sheet, then voice
+- **Reference sheet (realistic version, use this one):** `CharacterLibrary/ReferenceSheets/010-piloncito/reference-sheet.png`, approved 2026-12-25
+- **Sheet prompt:** `reference-sheet-prompt.txt` in the same folder. Higgsfield job `0027ff64-4e7a-40b6-9f98-bbf632e9e559` (rainbow version, recolored afterwards)
+- **Sheet notes:** Approved changes from the original picture: the poncho is green, white and red instead of rainbow, the coat is a darker brown, the eyebrows are two small tan spots, and he walks on four legs. The face drawings do not show the poncho, but he always wears it. A few tassels have uneven color, so check the poncho in his first scene. Never use the rainbow picture or the uncorrected Higgsfield job as a scene reference.
+- **Development status:** Reference sheet approved. Next: voice
 - **Note:** Renamed from Chocolito because a similar name was already in use.
 
 ## Empty categories
