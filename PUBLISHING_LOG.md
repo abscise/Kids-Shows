@@ -23,7 +23,7 @@ The permanent publishing history of Patitas Del Rancho (`@patitasdelrancho`).
 | Platform | Status | Published or scheduled for | Post URL | Post ID | Last verified | Notes |
 |---|---|---|---|---|---|---|
 | TikTok | NOT_PUBLISHED | - | - | - | - | - |
-| Instagram | NEEDS_VERIFICATION | - | - | - | - | The Instagram account is not confirmed and cannot be checked from here. Ask the director. |
+| Instagram | NOT_PUBLISHED | - | - | - | - | Account confirmed in Buffer. The director says nothing is posted there (2026-12-25). |
 | YouTube | NOT_PUBLISHED | - | - | - | - | - |
 
 ## PDR-002: ¡Despierta, Piloncito!
@@ -41,7 +41,7 @@ The permanent publishing history of Patitas Del Rancho (`@patitasdelrancho`).
 | Platform | Status | Published or scheduled for | Post URL | Post ID | Last verified | Notes |
 |---|---|---|---|---|---|---|
 | TikTok | NOT_PUBLISHED | - | - | - | - | - |
-| Instagram | NEEDS_VERIFICATION | - | - | - | - | The Instagram account is not confirmed and cannot be checked from here. Ask the director. |
+| Instagram | NOT_PUBLISHED | - | - | - | - | Account confirmed in Buffer. The director says nothing is posted there (2026-12-25). |
 | YouTube | NOT_PUBLISHED | - | - | - | - | - |
 
 ## History
@@ -52,3 +52,5 @@ The permanent publishing history of Patitas Del Rancho (`@patitasdelrancho`).
 | 2026-12-25 14:06 UTC | PDR-002 | All | Added to the log | - |
 | 2026-12-25 14:06 UTC | PDR-001 | Instagram | NOT_PUBLISHED -> NEEDS_VERIFICATION | The Instagram account is not confirmed and cannot be checked from here. Ask the director. |
 | 2026-12-25 14:06 UTC | PDR-002 | Instagram | NOT_PUBLISHED -> NEEDS_VERIFICATION | The Instagram account is not confirmed and cannot be checked from here. Ask the director. |
+| 2026-12-25 14:29 UTC | PDR-001 | Instagram | NEEDS_VERIFICATION -> NOT_PUBLISHED | Account confirmed in Buffer. The director says nothing is posted there (2026-12-25). |
+| 2026-12-25 14:29 UTC | PDR-002 | Instagram | NEEDS_VERIFICATION -> NOT_PUBLISHED | Account confirmed in Buffer. The director says nothing is posted there (2026-12-25). |
