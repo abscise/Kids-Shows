@@ -20,6 +20,14 @@ Credit limit approved by the director: 500. Pictures cost 2 credits each.
 | shot 7 v2 | `d4442075-0dda-4807-a918-47a889e144d9` | Two Canelitas; the extra one was painted out by hand |
 | shot 7 v3 | `47e8a5e9-b4d3-4673-a960-214b2045221e` | Edit had no effect, not used |
 
-Spent on pictures: 30 credits. The versions to use are in `previews/`, waiting for the director's approval.
+Spent on pictures: 30 credits. The versions to use are in `previews/`, approved by the director on 2026-12-25.
 
 The chorus picture shows a second, empty basket on the stage. The clips must have only one basket.
+
+## Clips
+
+Happy Wan, 1080p, 4 credits per second, with the matching piece of the song as audio reference.
+
+| Clip | Higgsfield job | Song | Credits | Note |
+|---|---|---|---|---|
+| shot 5 v1 | `34d1a914-f962-4b8c-b907-57984d799f2b` | 21.52 to 24.52 s | 12 | Lip-sync test |

@@ -1,6 +1,6 @@
 # Nursery-rhyme special: brief
 
-**Status:** Visual preparation. Song and storyboard are approved. The preview pictures are waiting for approval. No clips made.
+**Status:** Animation. Song, storyboard and preview pictures are approved. Shot 5 is made first as a lip-sync test, then shown to the director.
 
 One-time format. The studio's normal format, workflow, cast and style do not change.
 
