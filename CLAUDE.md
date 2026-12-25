@@ -94,6 +94,20 @@ Deliver 1080x1920, 9:16. Stop for approval wherever it says **OK**.
 10. **Packaging:** title, caption, hashtags, cover, audience setting. **OK**
     The user publishes.
 
+### Final delivery
+
+An episode is finished only when the user has one complete, playable MP4.
+
+- Vertical 9:16, 1080x1920, H.264, with audio in the file.
+- Dialogue, music, effects and captions where appropriate, scenes in order,
+  smooth transitions, no unnecessary black frames or unfinished scenes.
+- Send the actual file with a brief production summary. Never send only separate
+  scenes when a full video can be assembled. If it cannot be, explain the limit
+  and give the assets and the remaining steps.
+- Only after delivering it, ask: "Is this final version good, or would you like
+  any changes?" Send an updated MP4 after changes.
+- Never say an MP4 exists unless it was generated and is accessible.
+
 Then update `EPISODE_CONTINUITY.md`. Keep captions out of the top 220, bottom
 400 and right 160 pixels until checked on a phone. Talking characters, voice
 consistency and character consistency across clips are untested: treat the first

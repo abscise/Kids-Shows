@@ -67,6 +67,17 @@ Five clips make the six scenes. The hook reuses the start of the drop clip, so t
 - **Pictures:** Nano Banana Pro, 2K.
 - **Voices:** made first, so shot lengths fit the real lines.
 
+## Trial limits found on 2026-12-25
+
+Every separate voice and effects tool that was tried is refused on the Higgsfield
+free trial (Seed Audio 1.0 and 1.5, Text to Speech V2, Eleven v4, Qwen TTS, Mirelo
+SFX). Music tools were not tried. New plan:
+
+- **Dialogue and effects:** Wan 3.0 makes them together with the picture. Keep one
+  voice per character by passing approved audio or video on to the later clips.
+  This is untested.
+- **Music:** an original tune made with code during editing, at no credit cost.
+
 ## Cost
 
 | Item | Credits |
