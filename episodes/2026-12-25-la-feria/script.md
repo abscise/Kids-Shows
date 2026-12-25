@@ -1,6 +1,6 @@
 # La Feria: script
 
-**Status:** Draft 1, waiting for the director's approval
+**Status:** Approved by the director on 2026-12-25
 
 Every spoken line has a caption in both languages.
 
