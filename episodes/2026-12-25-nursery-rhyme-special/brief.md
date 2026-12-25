@@ -1,6 +1,6 @@
 # Nursery-rhyme special: brief
 
-**Status:** Storyboard stage. The director chose the song Fiesta A on 2026-12-25. Storyboard draft 1 is waiting for approval.
+**Status:** Visual preparation. Song and storyboard are approved. The preview pictures are waiting for approval. No clips made.
 
 One-time format. The studio's normal format, workflow, cast and style do not change.
 
