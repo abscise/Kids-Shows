@@ -26,4 +26,4 @@ Review shown on 2026-12-25. **Approved by the director on 2026-12-25.** All thre
 - **YouTube title, description and hashtags:** as approved. **Category (NEW):** Music
 - **Pinned comment:** as approved, by hand on TikTok and Instagram
 - **Cover frame for TikTok and Instagram (NEW):** 33 seconds
-- **Scheduled (Pacific):** YouTube Shorts, Saturday, December 26, 2026, 9:00 AM. TikTok, Saturday, December 26, 4:00 PM. Instagram, Sunday, December 27, 1:00 PM
+- **Scheduled (Pacific):** YouTube Shorts, Saturday, December 26, 2026, 9:00 AM. TikTok, Saturday, December 26, 4:00 PM. Instagram, Saturday, December 26, 9:00 AM

@@ -53,7 +53,7 @@ The permanent publishing history of Patitas Del Rancho (`@patitasdelrancho`).
 | Platform | Status | Published or scheduled for | Post URL | Post ID | Last verified | Notes |
 |---|---|---|---|---|---|---|
 | TikTok | SCHEDULED | 2026-12-26 16:00 Pacific | - | 6b2e80893b7750b7ea95766b | - | Approved by the director. Buffer confirms the schedule and AI label |
-| Instagram | SCHEDULED | 2026-12-27 13:00 Pacific | - | 6b2e7fea2b0a871074d84b81 | - | Moved from 2026-12-26 09:00 with the director's approval. Buffer confirms the new time |
+| Instagram | SCHEDULED | 2026-12-26 09:00 Pacific | - | 6b2e7fea2b0a871074d84b81 | - | Moved from 2026-12-27 13:00 at the director's request. Buffer confirms the new time |
 | YOUTUBE_SHORTS | SCHEDULED | 2026-12-26 09:00 Pacific | - | 6b2e7f269150bd720a46ac66 | - | Approved by the director. Buffer confirms the schedule, type Short, Made for Kids and AI label |
 
 ## History
@@ -80,3 +80,4 @@ The permanent publishing history of Patitas Del Rancho (`@patitasdelrancho`).
 | 2026-12-25 14:39 UTC | PDR-001 | YOUTUBE_SHORTS | PENDING_APPROVAL -> NOT_PUBLISHED | The director chose Piloncito only for now |
 | 2026-12-25 14:41 UTC | PDR-002 | TikTok | PENDING_APPROVAL -> SCHEDULED | 6b2e80893b7750b7ea95766b Approved by the director. Buffer confirms the schedule and AI label |
 | 2026-12-25 14:41 UTC | PDR-002 | Instagram | SCHEDULED -> SCHEDULED | Moved from 2026-12-26 09:00 with the director's approval. Buffer confirms the new time |
+| 2026-12-25 14:43 UTC | PDR-002 | Instagram | SCHEDULED -> SCHEDULED | Moved from 2026-12-27 13:00 at the director's request. Buffer confirms the new time |

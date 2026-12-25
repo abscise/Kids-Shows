@@ -64,3 +64,4 @@ Audience activity by day and hour comes from YouTube Studio, Instagram's dashboa
 |---|---|
 | 2026-12-25 | First research. Before it, *¡Despierta, Piloncito!* was approved and scheduled on YouTube and Instagram for Saturday, December 26, 9:00 AM Pacific |
 | 2026-12-25 | With the director's approval, Instagram moved to Sunday, December 27, 1:00 PM Pacific, and TikTok was scheduled for Saturday, December 26, 4:00 PM Pacific |
+| 2026-12-25 | The director moved Instagram back to Saturday, December 26, 9:00 AM Pacific |
