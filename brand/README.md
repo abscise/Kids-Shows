@@ -1,0 +1,18 @@
+# Channel brand: Patitas Del Rancho
+
+- **Channel name:** Patitas Del Rancho, chosen by the director on 2026-12-25. Handle: `@patitasdelrancho` on YouTube and TikTok. Instagram: Needs confirmation.
+- **Status of the pictures:** Proposed. Not approved yet.
+
+| File | Use | Size |
+|---|---|---|
+| `Patitas-Del-Rancho-avatar.jpg` | Profile picture on TikTok, Instagram and YouTube | 1600x1600, shown as a circle |
+| `Patitas-Del-Rancho-youtube-banner.jpg` | YouTube banner. TikTok and Instagram profiles have no banner | 2560x1440. Faces and name fit YouTube's central safe area (1546x423) |
+
+**Characters:** Nopalito (001), Canelita (002), Tamalín (005), Piloncito (010). The ranch is a channel background, not a story location.
+
+## Picture jobs
+
+- Avatar: `40a79b6b-d343-4115-8600-1468a4ad1872`, then `78aab0ee-2d48-4aae-9ed6-c25522411e47` (eyebrow spots and bandana corrected)
+- Banner: `7472ba68-8a9c-444c-bfcb-3db576d50565`, then `f2292ad0-e777-401c-8898-1dcafae990fd` (wider ranch) and `a07f2639-c818-44bf-9e88-ba67b44ce16d` (roof corrected)
+- Scripts and prompts: `production/`. The name is added by `finish.py`, not by the picture tool.
+- Cost: 26 Higgsfield credits, including rejected tries.

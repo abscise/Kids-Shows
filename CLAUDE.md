@@ -212,6 +212,7 @@ its files are committed and pushed.
 
 ## Other files
 
+- `brand/`: channel name, profile picture and banner.
 - `episodes/<date>-<slug>/`: lyrics, storyboard, prompts, job IDs and upload
   text.
 - `output/`: clips, audio and finished videos. Git ignores it and cloud sessions

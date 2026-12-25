@@ -23,6 +23,8 @@ All videos are vertical 9:16, 1080x1920. The same video goes to all three platfo
 
 ## 2. Brand identity
 
+**Channel name:** Patitas Del Rancho (`@patitasdelrancho`). Pictures are in `brand/`.
+
 Our own pets and animals star in animated children's entertainment with a Hispanic and Latino heart, welcoming to English-speaking and Spanish-speaking families.
 
 **Content:** Spanish nursery rhymes, English nursery rhymes, Spanglish songs, bilingual children's music, educational songs, animal and pet songs, interactive sing-alongs, and dancing and movement songs.
@@ -197,3 +199,4 @@ Update it when the director approves a meaningful change to our branding or publ
 | Date | Change |
 |---|---|
 | 2026-12-25 | Guide created |
+| 2026-12-25 | Channel name added: Patitas Del Rancho |
