@@ -45,7 +45,7 @@ Happy Wan, 1080p, 4 credits per second, with the matching piece of the song as a
 | shot 12 v1 | `374ec72f-f394-47d2-a2ba-2398e91b30d2` | 60.28 to 70.28 s | 40 | Good |
 | shot 13 v1 | `834f3957-8445-4ff9-92fb-38148161841c` | 69.60 to 77.60 s | 32 | Good. Runs 0.27 s late, corrected in editing |
 | shot 14 v1 | `cb088f53-2fbf-4e06-8b17-b15f705a58a7` | 76.40 to 82.40 s | 24 | Good. Runs 0.13 s early, corrected in editing |
-| shot 10 v2 | `6e37dcfd-eafc-40e4-8507-df1b801eabfa` | 47.37 to 53.37 s | 24 | Rendering |
+| shot 10 v2 | `6e37dcfd-eafc-40e4-8507-df1b801eabfa` | 47.37 to 53.37 s | 24 | Good |
 | shot 8 v2 | `54862ea8-0fb9-47ca-ad51-8e29c93281e5` | 36.24 to 43.24 s | 28 | Rendering |
 
 Rule for every clip: no counting on toes. Paws stay open and round, with no pointing, no fists and no single raised toe.
