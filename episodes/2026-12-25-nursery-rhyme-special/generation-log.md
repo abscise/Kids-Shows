@@ -47,9 +47,11 @@ Happy Wan, 1080p, 4 credits per second, with the matching piece of the song as a
 | shot 14 v1 | `cb088f53-2fbf-4e06-8b17-b15f705a58a7` | 76.40 to 82.40 s | 24 | Good. Runs 0.13 s early, corrected in editing |
 | shot 10 v2 | `6e37dcfd-eafc-40e4-8507-df1b801eabfa` | 47.37 to 53.37 s | 24 | Good |
 | shot 8 v2 | `54862ea8-0fb9-47ca-ad51-8e29c93281e5` | 36.24 to 43.24 s | 28 | Good: claps land on the words |
+| shot 9 picture v2 | `08f2262a-7646-4215-bb85-49ee09c9816d` | Concha changed at the director's request | 2 | Good, `previews/shot-09-v2.jpg` |
+| shot 9 v2 | `16db544e-f7d0-4317-a699-55d768dd7e22` | 43.28 to 48.28 s | 20 | Good. Replaces v1, whose concha looked like a brain |
 
 Rule for every clip: no counting on toes. Paws stay open and round, with no pointing, no fists and no single raised toe.
 
 ## Assembly
 
-`production/edit.py` builds the film from the clips and the song: `python3 edit.py OUT.mp4 -0.06`. Total spent: 458 of 500 credits.
+`production/edit.py` builds the film from the clips and the song: `python3 edit.py OUT.mp4 -0.06`. Total spent: 480 of 500 credits.
