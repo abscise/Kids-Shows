@@ -1,6 +1,3 @@
 # Master character index
 
-One row per character the user has approved. Nothing is listed before approval.
-
-| ID | Name | Category | Species or type | Profile | Reference sheet | Relationships | Episodes |
-|---|---|---|---|---|---|---|---|
+The character catalog is now [`CHARACTER_LIBRARY.md`](../../CHARACTER_LIBRARY.md) in the main folder. Approved images are in [`ReferenceSheets/`](../ReferenceSheets/).
