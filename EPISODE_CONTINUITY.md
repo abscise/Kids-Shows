@@ -26,7 +26,7 @@ None.
 
 ## Planned order (scripts not approved)
 
-1. *La Feria*: Canelita rides the roller coaster.
+1. *La Feria*: Canelita rides the roller coaster. Story approved 2026-12-25 (`episodes/2026-12-25-la-feria/story.md`). Once the film is finished, two facts become official: Canelita secretly gets dizzy, and Nopalito loves roller coasters.
 2. *Sana, Sana*: the sequel, where she feels sick afterward.
 
 Neither has happened in the story yet. Each still needs its own approval at every step.
