@@ -31,6 +31,7 @@ Happy Wan, 1080p, 4 credits per second, with the matching piece of the song as a
 | Clip | Higgsfield job | Song | Credits | Note |
 |---|---|---|---|---|
 | shot 5 v1 | `34d1a914-f962-4b8c-b907-57984d799f2b` | 21.52 to 24.52 s | 12 | Lip-sync and claps good. Rejected: a single raised toe looks like a rude gesture |
-| shot 5 v2 | `0d77ae9c-a5d6-4a12-b135-97fd1b29bb76` | 21.52 to 24.52 s | 12 | Good. Start the clip at 0.137 s so the claps land on the words. Waiting for the director |
+| shot 5 v2 | `0d77ae9c-a5d6-4a12-b135-97fd1b29bb76` | 21.52 to 24.52 s | 12 | Good. Start the clip at 0.137 s so the claps land on the words. Approved |
+| shot 7 v1 | `47ccfd9f-19f2-4677-b266-23984488322b` | 27.60 to 35.60 s | 32 | First group shot |
 
 Rule for every clip: no counting on toes. Paws stay open and round, with no pointing, no fists and no single raised toe.
